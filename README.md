@@ -8,7 +8,7 @@ Landing page de tienda de belleza desarrollada con **Python + Reflex**, inspirad
 
 | Entorno | URL |
 |---|---|
-| Local | [http://localhost:3002/](http://localhost:3002/) |
+| Local | [http://localhost:3002/](http://localhost:3000/) |
 
 ---
 
